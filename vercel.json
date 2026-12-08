@@ -46,6 +46,10 @@
     {
       "source": "/studio/data.js",
       "destination": "/api/studio?f=data.js"
+    },
+    {
+      "source": "/studio/img/:path*",
+      "destination": "/img/:path*"
     }
   ],
   "functions": {
@@ -55,7 +59,7 @@
   },
   "headers": [
     {
-      "source": "/studio/img/(.*)",
+      "source": "/img/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
