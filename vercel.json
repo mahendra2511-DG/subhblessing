@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/studio", "destination": "/studio/", "permanent": false },
+    { "source": "/admin", "destination": "/studio/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/studio/", "destination": "/api/studio?f=index.html" },
+    { "source": "/studio/index.html", "destination": "/api/studio?f=index.html" },
+    { "source": "/studio/app.js", "destination": "/api/studio?f=app.js" },
+    { "source": "/studio/app.css", "destination": "/api/studio?f=app.css" },
+    { "source": "/studio/data.js", "destination": "/api/studio?f=data.js" }
+  ],
+  "functions": {
+    "api/studio.js": { "includeFiles": "private/**" }
+  },
+  "headers": [
+    { "source": "/studio/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+  ]
+}

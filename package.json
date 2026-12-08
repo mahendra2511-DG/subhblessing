@@ -1,0 +1,9 @@
+{
+  "name": "subhblessing",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SubhBlessing: public website with bookings and reviews, plus Shubhra's admin studio",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "dependencies": { "@vercel/blob": "^2.9.0" }
+}
